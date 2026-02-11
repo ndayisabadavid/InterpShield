@@ -1,0 +1,30 @@
+
+{
+  "name": "interpshield",
+  "version": "1.0.0",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "electron .",
+    "build": "electron-builder build --win --mac",
+    "package": "electron-builder"
+  },
+  "dependencies": {
+    "@google-cloud/speech": "^6.7.0",
+    "docx": "^9.0.3",
+    "lucide-react": "^0.446.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.2",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3",
+    "typescript": "^5.4.5",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@types/node": "^20.12.7",
+    "@types/ws": "^8.5.10"
+  }
+}

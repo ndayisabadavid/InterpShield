@@ -1,0 +1,9 @@
+
+{
+  "name": "InterpShield",
+  "description": "Production-grade live captioning tool for interpreters, featuring real-time system audio transcription, multi-language support, and privacy-first local exports.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
